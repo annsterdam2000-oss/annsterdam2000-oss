@@ -1,43 +1,34 @@
 # RAPTURE
 
-> Independent developer. Building tools, exploring systems, and documenting the process.
+Привет, я Тимофей. В сети обычно использую ник RAPTURE.
 
-**Тимофей** · online as **RAPTURE**
+Занимаюсь своими проектами, пишу на Python, иногда ковыряюсь в вебе и системных утилитах. Чаще всего сначала появляется идея, потом я пытаюсь довести её до рабочего инструмента. Не всё получается с первого раза, но в этом, собственно, и смысл.
 
-I work on small utilities and larger independent projects — mostly around Python, system tooling, automation, and information security. I value clear architecture, practical functionality, and software that does what it claims.
+## Проекты
 
----
+| Проект | Что это |
+|---|---|
+| [GERYON RECON](https://github.com/annsterdam2000-oss/geryon-recon) | Модульная система для сбора и анализа технической информации. |
+| [IRIS](https://github.com/annsterdam2000-oss/IRIS) | Утилита для просмотра информации о системе и сети. |
+| [RAPTURE HQ](https://github.com/annsterdam2000-oss/RAPTURE-HQ) | Моя небольшая страница со ссылками и проектами. |
+| [markdown-to-telegram](https://github.com/annsterdam2000-oss/markdown-to-telegram) | Небольшой инструмент для подготовки Markdown-текста к отправке в Telegram. |
 
-## Projects
+## Чем пользуюсь
 
-| Project | Description | License |
-|---|---|---|
-| [GERYON RECON](https://github.com/annsterdam2000-oss/geryon-recon) | Modular research and reconnaissance platform with a distributed architecture. | AGPL-3.0 |
-| [IRIS](https://github.com/annsterdam2000-oss/IRIS) | Cross-platform, read-only utility for collecting system and network information. | MIT |
-| [RAPTURE HQ](https://github.com/annsterdam2000-oss/RAPTURE-HQ) | Personal hub for projects and official links. | MIT |
-| [markdown-to-telegram](https://github.com/annsterdam2000-oss/markdown-to-telegram) | A small tool for preparing Markdown text for Telegram. | — |
+- Python, JavaScript, SQL
+- HTML и CSS
+- Git, GitHub, VS Code
+- Linux, Docker
 
----
+Интересуюсь автоматизацией, системами, OSINT и информационной безопасностью. В основном учусь на практике: читаю документацию, пробую, ломаю, исправляю и переделываю.
 
-## Stack & interests
+## Где меня найти
 
-- **Languages:** Python, JavaScript, SQL
-- **Web:** HTML, CSS, FastAPI
-- **Tools:** Git, GitHub, VS Code, Linux, Docker
-- **Areas:** system utilities, automation, OSINT, web security, backend development
-
-I prefer understanding the systems I build — from their architecture to the details that make them reliable.
-
----
-
-## Links
-
-- [GitHub](https://github.com/annsterdam2000-oss)
 - [Telegram — devlog](https://t.me/rapture_devlog)
 - [XERJ Corpus Hub](https://hub.xerj.org/contributors/annsterdam2000-oss)
 
 ---
 
-<sub>Independent work. No noise, just progress.</sub>
+*Пока делаю — будет что показать.*
 
 **Всем 200 OK.**
